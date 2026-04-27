@@ -1,7 +1,6 @@
-<a href="https://github.com/VoltAgent/voltagent">
-     <img width="1500"  alt="claude-skills" src="https://github.com/user-attachments/assets/d012a0d2-cec3-4630-ba5e-acc339dbe6cf" />
-</a>
-
+<div align="center">
+  <img src="assets/cover.png" alt="DesignAgentHub Cover" width="100%">
+</div>
 
 <br/>
 <br/>
@@ -17,7 +16,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Recuento de DESIGN.md](https://img.shields.io/badge/DESIGN.md%20count-69-10b981?style=classic)
-[![Última actualización](https://img.shields.io/github/last-commit/VoltAgent/awesome-design-md?label=Última%20actualización&style=classic)](https://github.com/VoltAgent/awesome-design-md)
+[![Última actualización](https://img.shields.io/github/last-commit/ByChokeYT/DesignAgentHub?label=Última%20actualización&style=classic)](https://github.com/ByChokeYT/DesignAgentHub)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
 </div>
@@ -194,3 +193,15 @@ Antes de abrir un PR, por favor [abre un problema (issue)](https://github.com/Vo
 Licencia MIT - ver [LICENSE](LICENSE)
 
 Este repositorio es una colección curada de documentos de sistema de diseño extraídos de sitios web públicos. Todos los archivos DESIGN.md se proporcionan "tal cual" sin garantía. Los tokens de diseño extraídos representan valores CSS públicamente visibles. No reclamamos la propiedad de la identidad visual de ningún sitio. Estos documentos existen para ayudar a los agentes de IA a generar una interfaz de usuario consistente.
+
+---
+
+## Contacto y Comunidad
+
+Si quieres colaborar o tienes alguna pregunta, puedes encontrarme en:
+
+- 📧 **Correo Corporativo**: [choque151.jlc@gmail.com](mailto:choque151.jlc@gmail.com)
+- 🔗 **LinkedIn**: [Jose Luis Choquevillca](https://www.linkedin.com/in/jose-luis-choquevillca/)
+- 🐙 **GitHub**: [ByChokeYT](https://github.com/ByChokeYT)
+- ✒️ **CodePen**: [ByChokeYT](https://codepen.io/ByChokeYT)
+- 📄 **Portafolio CV**: [cvbychoke.netlify.app](https://cvbychoke.netlify.app/)
